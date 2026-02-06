@@ -1,1 +1,1 @@
-Style guide for the Orca documentation can be found [here]().
+Style guide for the Orca documentation can be found [here](https://github.com/orca-accelerator/orca-website/wiki/Orca-Style-Guide).
